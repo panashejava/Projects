@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(135deg, #4a90e2, #7b61ff, #00c6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Decorative blurred background circles */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    filter: blur(10px);
+    z-index: -1;
+}
+
+body::before {
+    background: rgba(255, 255, 255, 0.25);
+    top: 10%;
+    left: 10%;
+}
+
+body::after {
+    background: rgba(255, 0, 150, 0.25);
+    right: 10%;
+    bottom: 10%;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    text-align: center;
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(15px) saturate(160%);
+    -webkit-backdrop-filter: blur(15px) saturate(160%);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255, 255, 255, 0.35);
+
+    color: white;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 28px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    color: white;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: white;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+
+    color: white;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
